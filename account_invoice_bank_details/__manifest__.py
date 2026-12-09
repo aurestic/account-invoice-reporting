@@ -1,10 +1,10 @@
 {
     "name": "Invoice Bank Account Details",
     "summary": "Print the bank account details on the invoice report",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1",
     "category": "Account",
     "website": "https://github.com/OCA/account-invoice-reporting",
-    "author": "Camptocamp, " "Odoo Community Association (OCA)",
+    "author": "Camptocamp, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "depends": ["account"],
     "data": [
