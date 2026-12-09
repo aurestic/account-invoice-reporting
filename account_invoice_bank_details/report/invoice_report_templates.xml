@@ -4,7 +4,13 @@
         id="report_invoice_document_bank_details"
         inherit_id="account.report_invoice_document"
     >
-        <xpath expr="//span[@id='payment_terms_note_id']" position="after">
+        <!-- After the payment terms block, which is now only rendered when it
+             has something to show: anchoring on payment_terms_note_id lost the
+             bank details on invoices without a payment terms note. -->
+        <xpath
+            expr="//div[@id='payment_term']/t[@t-set='payment_term_details']/following-sibling::div[1]"
+            position="after"
+        >
             <p class="mb-auto text-left">
                 <strong>Payment information:</strong>
             </p>
